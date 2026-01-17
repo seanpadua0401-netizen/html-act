@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    h1, h3 {
+      text-align: center;
+    }
+
+    nav {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #0077cc;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin: 20px 0;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    figure {
+      text-align: center;
+    }
+
+    figcaption {
+      margin-top: 8px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    video {
+      max-width: 100%;
+      border-radius: 10px;
+      display: block;
+      margin: 20px auto;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    hr {
+      margin: 30px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1><b>MY GALLERY</b></h1>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+  </nav>
+
+  <hr>
+
+  <h3>MY PICTURE</h3>
+  <div class="gallery">
+    <figure>
+      <img src="img/6.jpg" alt="Project 6">
+      <figcaption>Project 6</figcaption>
+    </figure>
+    <figure>
+      <img src="img/7.jpg" alt="Project 7">
+      <figcaption>Project 7</figcaption>
+    </figure>
+    <figure>
+      <img src="img/8.jpg" alt="Project 8">
+      <figcaption>Project 8</figcaption>
+    </figure>
+    <figure>
+      <img src="img/10.jpg" alt="Project 10">
+      <figcaption>Project 10</figcaption>
+    </figure>
+    <figure>
+      <img src="img/11.jpg" alt="Project 11">
+      <figcaption>Project 11</figcaption>
+    </figure>
+    <figure>
+      <img src="img/12.jpg" alt="Project 12">
+      <figcaption>Project 12</figcaption>
+    </figure>
+    <figure>
+      <img src="img/13.jpg" alt="Project 13">
+      <figcaption>Project 13</figcaption>
+    </figure>
+  </div>
+
+  <hr>
+
+  <h3>MY VIDEO</h3>
+  <video controls>
+    <source src="videos/codeplay.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</body>
+</html>
